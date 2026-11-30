@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-11-27",
-    "london": "London: gold Asian high 3,657.40 sweep karke 3,673.00 gaya, phir 3,660-3,670 shelf do dafa reject hui; BTC 62,248.91 poke karke 1H close 61,729.65 (62,006 reclaim fail), ETH 1,755.22 poke, SOL 73.93 poke — sab highs reject hoke neeche drift kar rahe hain.",
-    "ny": "NY: GOLD SHORT pending CANCELLED 20:04 PKT — TP1 3,626.28 pehle print hua (19:00 15m C 3,625.00), 3,657 retest nahi aya; idea void. Gold 3,619.55 sweep hua (L 3,614.68) lekin displacement up nahi — long bhi nahi. BTC/ETH/SOL supports displacement down ke saath toot gaye (BTC 59,064, ETH 1,642, SOL 70.60) — koi long nahi. US Black Friday early close 23:00 PKT, thin liquidity."
+    "date": "2026-11-30",
+    "london": "London: GOLD 3,681.55 sweep karke 3,696.27 gaya phir reject (29 Nov daily close 3,686.73 ke upar tha, aaj hold nahi hua) — bias-shift up CONFIRM nahi hua; price 3,648.38 pullback mein, pehla draw neeche 3,626.28/3,619.55 ki taraf. BTC/ETH/SOL ne 04:00 PKT Asian mein neeche ke pools sweep + reclaim kiye (BTC 59,489.63, ETH 1,620, SOL 69.74) — entry windows guzar gayin, ab highs se pullback mein hain. Koi nayi signal nahi.",
+    "ny": "NY: Gold 3,626.28/3,619.55 sweep + displacement up = long arms (entry ~3,628, TP1 3,657.40, TP2 3,681.55); 3,681.55 retest + rejection = short arms (TP1 3,657.40, R:R 1.39 — floor se neeche, TP2 zaroori). BTC 59,489.63 pullback + displacement up = long arms. AUD/USD 0.6659 reclaim FAIL, USD/CHF 0.8366 resistance toot gaya. CAD GDP 18:30 PKT (NY window)."
   },
   "scoreboard": {
     "losses": 1,
@@ -121,5 +121,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,626.28 printed before entry (19:00 15m close 3,625.00, 20:04 PKT) while the 3,657 retest never came (post-issue high 3,649.48) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss."
     }
   ],
-  "updated_pkt": "2026-11-27 20:04"
+  "updated_pkt": "2026-11-30 11:45"
 }
