@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-11-30",
-    "london": "London: Gold 3,639.93 sweep karke 3,632.18 gaya (17:00), 17:15 displacement up (+7.19) hold nahi hua — price wapas 3,636.44, pehla draw ab seedha 3,626.28/3,619.55 ki taraf. BTC ne 59,489.63 dobara sweep kiya (59,005) phir taaza displacement up (17:45 15m +201, H 59,929.69) — bounce ho gaya, entry window guzar gayi. GBP/USD 1.3080 reclaim FAIL (acceptance neeche, 1.3049); AUD/USD 0.6630 toot gaya (0.6612, bounce nahi). Koi nayi signal nahi.",
-    "ny": "NY: Gold 3,626.28/3,619.55 sweep + displacement up = long arms (entry ~3,628, TP1 3,657.40, R:R ~2.7) — watcher armed; 3,632.18 tootne par draw seedha pool ki taraf. BTC pullback 59,489.63 + hold = long re-arms (R:R marginal, grade <80 — abhi nahi). CAD GDP 18:30 PKT (CAD only). NFP Friday 4 Dec 18:30 PKT — us din koi naya signal nahi."
+    "date": "2026-12-01",
+    "london": "London: Gold ne raat ko 3,626.28/3,619.55 tod kar 3,583.00 tak sweep kiya, phir taaza displacement up (+52) — price wapas 3,632.41, pehla draw ab upar 3,639.93/3,657.40 ki taraf. BTC ne 57,873 sweep karke reclaim kiya (+2,887 → 60,760), ab pullback 60,274. ETH 1,618.21 sweep + reclaim → 1,709.06, ab 1,691.70. Koi nayi signal nahi — saare bounce Asian mein guzar gaye.",
+    "ny": "NY: Gold pullback 3,619.55–3,626.28 + displacement up = long arms (entry ~3,628, TP1 3,657.40, R:R ~2.7); 3,657.40/3,681.55 retest + rejection = short arms. BTC pullback 59,489.63 + displacement up = long re-arms (R:R 1.40 — floor se neeche, grade dekh kar). AUD GDP q/q kal 05:30 PKT (AUD only). NFP Friday 4 Dec 18:30 PKT — us din koi naya signal nahi."
   },
   "scoreboard": {
     "losses": 1,
@@ -121,5 +121,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,626.28 printed before entry (19:00 15m close 3,625.00, 20:04 PKT) while the 3,657 retest never came (post-issue high 3,649.48) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss."
     }
   ],
-  "updated_pkt": "2026-11-30 18:15"
+  "updated_pkt": "2026-12-01 11:45"
 }
