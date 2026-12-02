@@ -13,8 +13,8 @@
  "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
  "outlook": {
   "date": "2026-12-02",
-  "london": "London (11:45 PKT run): Gold supply 3,603-3,615 test kar raha hai (~3,608) — 10:30 par 3,614.38 sweep + rejection aya lekin displacement down follow-through nahi hua, doosra push chal raha hai. Draw neeche hai (3,583, phir equal lows 3,568.64). Fresh sweep + displacement down (close 3,599.75 ke neeche) aye to SHORT arms (TP1 3,583, TP2 3,568.64); acceptance 3,626.28 ke upar aye to short dead. CHF CPI 12:30 PKT par ehtiyat. Abhi koi signal nahi — trigger armed hai, watcher nazar rakh raha hai.",
-  "ny": "NY (18:15 PKT fresh read): London ke outcome par faisla hoga. Gold par supply-short (3,615 sweep + displacement down) aur 3,568 sweep-long dono armed hain — jo trigger displacement ke saath print hoga wahi signal bane ga. BTC 59,489.63 pool ke upar hai (~59,943) — sweep + displacement up = long watch. GBP/USD pool par base bana raha hai, displacement ka intezar hai. Friday NFP 18:30 PKT."
+  "london": "London (2 Dec): Gold ne 13:15 par 3,615.19/3,619.55 sweep kiya, displacement down nahi aya — 16:15 se 3,626.28 ke upar acceptance ban gaya, supply-short idea DEAD. Din ka high 3,636.53. BTC ne 13:00 par 60,652.01 sweep kiya lekin close wapas neeche (60,372.80) — rejection; ETH ka 1,691.27 sweep bhi reject hua (high 1,698.48). Koi signal issue nahi hua — triggers armed rahe, confirmation print nahi hua.",
+  "ny": "NY (18:45 PKT re-check): Gold ne 18:30 par bara displacement diya (body +32.93, H 3,685.00, C 3,673.83) — 3,639.93 ke upar acceptance ban gaya, lekin planned long ka TP1 3,657.40 entry se pehle cross ho gaya, is liye woh setup void hai aur koi signal nahi diya. 18:15 candle ka body (+10.43) plan ke +12 bar se neeche tha. Ab price ~3,671 premium par hai; FVG (3,643–3,673) pullback + displacement reaction aye to long ka fresh grade hoga (TP1 3,683.64, TP2 3,696.27). Acceptance 3,639.93 ke neeche aye to breakout fail, draw 3,568.64 equal lows ki taraf. Silver Bullet 20:00–21:00 PKT faisle wala window hai. Aaj koi signal nahi (0/5). Friday NFP 18:30 PKT — us din ehtiyat."
  },
  "scoreboard": {
   "losses": 1,
@@ -121,5 +121,5 @@
    "valid_until": "2026-11-28T02:00:00+05:00"
   }
  ],
- "updated_pkt": "2026-12-02 11:45"
+ "updated_pkt": "2026-12-02 18:45"
 }
