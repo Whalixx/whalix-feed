@@ -13,8 +13,8 @@
  "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
  "outlook": {
   "date": "2026-12-02",
-  "london": "London (pre-London re-read 09:30 PKT): Raat ko bounce reverse ho gaya — Gold 3,659.87 se gir kar 3,583.00 ke neeche accept hua (20:00 PKT displacement down), overnight low 3,568.64 (equal lows 3,568.64/3,568.94), ab ~3,595 par bounce hai lekin taaza displacement up nahi. Draw: pehle 3,599.75/3,603-3,615 supply test, phir displacement down aye to SHORT (TP1 3,583, TP2 3,568.64); 3,568 sweep + displacement up aye to LONG (TP1 3,619.55). CHF CPI 12:30 PKT par ehtiyat. Koi signal nahi — trigger ka intezar hai, 11:45 run fresh read karega.",
-  "ny": "NY: London ke outcome par fresh read hoga (18:15 PKT). Gold par 3,568 sweep-long aur 3,615 supply-short dono armed hain — jo trigger displacement ke saath print hoga wahi signal bane ga. BTC 59,489.63 pool ke upar hai (~60,085) — sweep + displacement up = long, 60,652 reclaim = squeeze. Friday NFP 18:30 PKT."
+  "london": "London (11:45 PKT run): Gold supply 3,603-3,615 test kar raha hai (~3,608) — 10:30 par 3,614.38 sweep + rejection aya lekin displacement down follow-through nahi hua, doosra push chal raha hai. Draw neeche hai (3,583, phir equal lows 3,568.64). Fresh sweep + displacement down (close 3,599.75 ke neeche) aye to SHORT arms (TP1 3,583, TP2 3,568.64); acceptance 3,626.28 ke upar aye to short dead. CHF CPI 12:30 PKT par ehtiyat. Abhi koi signal nahi — trigger armed hai, watcher nazar rakh raha hai.",
+  "ny": "NY (18:15 PKT fresh read): London ke outcome par faisla hoga. Gold par supply-short (3,615 sweep + displacement down) aur 3,568 sweep-long dono armed hain — jo trigger displacement ke saath print hoga wahi signal bane ga. BTC 59,489.63 pool ke upar hai (~59,943) — sweep + displacement up = long watch. GBP/USD pool par base bana raha hai, displacement ka intezar hai. Friday NFP 18:30 PKT."
  },
  "scoreboard": {
   "losses": 1,
@@ -121,5 +121,5 @@
    "valid_until": "2026-11-28T02:00:00+05:00"
   }
  ],
- "updated_pkt": "2026-12-02 09:30"
+ "updated_pkt": "2026-12-02 11:45"
 }
