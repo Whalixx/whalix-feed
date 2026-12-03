@@ -132,12 +132,13 @@
       "rr_tp1": 2.3,
       "session": "New York",
       "sl": 3702,
-      "status": "pending",
+      "status": "expired",
       "strength": 72,
       "tp1": 3768,
       "tp2": 3842.02,
-      "valid_until": "2026-12-04T02:00:00+05:00"
+      "valid_until": "2026-12-04T02:00:00+05:00",
+      "status_note": "Expired unfilled at 02:00 PKT (4 Dec) — entry 3,722 never filled: post-issue low was 3,723.81 (23:15 PKT), just ~1.8 pts short. TP1 3,768 also never printed after issue (high 3,766.35) and invalidation 3,711.53 was never touched. Never a trade — not a win, not a loss."
     }
   ],
-  "updated_pkt": "2026-12-03 18:20"
+  "updated_pkt": "2026-12-04 02:04"
 }
