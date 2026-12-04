@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-04",
-    "london": "London (4 Dec): Gold ka kal wala breakout fail — 3,737.71 se 3,629.23 tak gira, ab ~3,635 mid-range mein hai. Long sirf 3,640.77 ke upar displacement + 3,660.73 MSS par, short sirf 3,660.73-3,686.36 retest rejection par arm hoga. Abhi koi A-grade signal nahi.",
-    "ny": "NY (4 Dec): Aaj NFP 18:30 PKT hai (forecast 92K) + CAD jobs bhi 18:30 — NFP se pehle koi position nahi, sab London plans 18:15 par expire. NY run NFP ke baad gold ka fresh draw re-read karega. Aaj 0/5 signals."
+    "london": "London (4 Dec): Gold kal ke breakout fail ke baad 3,737.71 se 3,614.59 tak gira, phir 3,614.59-3,645.15 range mein chop raha. Koi A-grade signal nahi bana — 0/5. London ne sell-side liquidity le li hai; NY mein continuation chase nahi, sweep-reaction ka intezaar hai.",
+    "ny": "NY (4 Dec): NFP 18:30 PKT (forecast 92K) + CAD jobs bhi 18:30 — NFP se pehle koi position nahi. Gold ~3,617 day-lows par hai, equal-lows pool 3,614.59 seedha neeche hai. Post-NFP plan: 3,614.59 sweep + 3,645.15 ke upar displacement = LONG re-grade (TP1 3,660.73); 3,614.59 ke neeche acceptance + retest rejection = SHORT re-grade (TP1 3,568.64); spike 3,660.73-3,686.36 shelf reject kare to bhi short re-grade. Silver Bullet 20:00-21:00 aur 23:00-00:00 PKT asal windows hain. Aaj 0/5 signals."
   },
   "scoreboard": {
     "losses": 1,
@@ -140,5 +140,5 @@
       "status_note": "Expired unfilled at 02:00 PKT (4 Dec) — entry 3,722 never filled: post-issue low was 3,723.81 (23:15 PKT), just ~1.8 pts short. TP1 3,768 also never printed after issue (high 3,766.35) and invalidation 3,711.53 was never touched. Never a trade — not a win, not a loss."
     }
   ],
-  "updated_pkt": "2026-12-04 11:45"
+  "updated_pkt": "2026-12-04 18:15"
 }
