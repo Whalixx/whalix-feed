@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-03",
-    "london": "London (3 Dec): Gold ne 3,638.17 sweep ke baad 14:00 se displacement up diya — 3,685/3,696.27 range-top acceptance ke saath toot gaya aur price 3,768 tak gaya, London ka draw mukammal aur bias-shift confirm. Crypto crash deep hua (BTC 50,855 low, ETH 1,480).",
-    "ny": "NY (3 Dec): Gold 3,768 sweep ke baad pullback LONG pending hai 3,722 par (SL 3,702, TP1 3,768 retest, TP2 3,842.02) — fill se pehle 15m close 3,711.53 ke neeche = cancel. Claims 18:30 aur ISM Services 20:00 PKT par spike mumkin hai, size chhoti rakho. Kal Friday NFP 18:30 PKT hai. Aaj 1/5 signals."
+    "date": "2026-12-04",
+    "london": "London (4 Dec): Gold ka kal wala breakout fail — 3,737.71 se 3,629.23 tak gira, ab ~3,635 mid-range mein hai. Long sirf 3,640.77 ke upar displacement + 3,660.73 MSS par, short sirf 3,660.73-3,686.36 retest rejection par arm hoga. Abhi koi A-grade signal nahi.",
+    "ny": "NY (4 Dec): Aaj NFP 18:30 PKT hai (forecast 92K) + CAD jobs bhi 18:30 — NFP se pehle koi position nahi, sab London plans 18:15 par expire. NY run NFP ke baad gold ka fresh draw re-read karega. Aaj 0/5 signals."
   },
   "scoreboard": {
     "losses": 1,
@@ -140,5 +140,5 @@
       "status_note": "Expired unfilled at 02:00 PKT (4 Dec) — entry 3,722 never filled: post-issue low was 3,723.81 (23:15 PKT), just ~1.8 pts short. TP1 3,768 also never printed after issue (high 3,766.35) and invalidation 3,711.53 was never touched. Never a trade — not a win, not a loss."
     }
   ],
-  "updated_pkt": "2026-12-04 02:04"
+  "updated_pkt": "2026-12-04 11:45"
 }
