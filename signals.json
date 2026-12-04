@@ -14,15 +14,15 @@
   "outlook": {
     "date": "2026-12-04",
     "london": "London (4 Dec): Gold kal ke breakout fail ke baad 3,737.71 se 3,614.59 tak gira, phir 3,614.59-3,645.15 range mein chop raha. Koi A-grade signal nahi bana — 0/5. London ne sell-side liquidity le li hai; NY mein continuation chase nahi, sweep-reaction ka intezaar hai.",
-    "ny": "NY (4 Dec): NFP ne gold ko 3,620.97 se 3,717.50 tak displace kar diya — 3,686.36 shelf ke upar acceptance aur 3,690.46 pullback hold confirm hai. Plan ke purane TP entry se pehle print ho gaye (chase void), is liye fresh continuation long pending pullback par hai: entry 3,695, TP1 3,737.71, TP2 3,768. Aaj 1/5 signals. PM Silver Bullet 23:00-00:00 PKT baqi hai; 15m close 3,686.36 ke neeche = idea dead."
+    "ny": "NY (4 Dec): NFP displacement ke baad pending gold long 3,695 par fill hua (20:24 PKT) aur TP1 3,737.71 21:16 PKT par hit — trade +2.51R par close. Live record ab 1W / 1L, total +1.80R. Price ~3,746 hai, agla draw kal ka high 3,768 hai — chase nahi; 3,768 acceptance ke baad pullback hold hua to fresh long re-read hoga. PM Silver Bullet 23:00-00:00 PKT baqi hai. Aaj 1/5 signals."
   },
   "scoreboard": {
     "losses": 1,
     "note": "Record started 2026-11-18. Every call is written before the move and scored in public — wins and losses both.",
-    "total_closed": 1,
-    "total_r": -0.71,
-    "win_pct": 0.0,
-    "wins": 0
+    "total_closed": 2,
+    "total_r": 1.8,
+    "win_pct": 50.0,
+    "wins": 1
   },
   "signals": [
     {
@@ -151,12 +151,13 @@
       "rr_tp1": 2.51,
       "session": "New York — Silver Bullet, pending pullback",
       "sl": 3678,
-      "status": "pending",
+      "status": "tp1",
       "strength": 70,
       "tp1": 3737.71,
       "tp2": 3768,
-      "valid_until": "2026-12-05T02:00:00+05:00"
+      "valid_until": "2026-12-05T02:00:00+05:00",
+      "status_note": "TP1 HIT 21:16 PKT — entry 3,695 filled 20:24 PKT (1m low 3,694.73, 1m close 3,694.86; the watcher's 2-minute spot polling missed the brief dip, candle verification confirms the fill — the same candle-fill rule that scored the 3 Dec 1.8-pt miss as unfilled). TP1 3,737.71 printed 21:16 PKT (15m high 3,739.96). Closed at TP1 per scoring discipline: +2.51R (42.71 pts / 17 pts risk). SL 3,678 and invalidation 3,686.36 were never touched. First win of the live record."
     }
   ],
-  "updated_pkt": "2026-12-04 20:06"
+  "updated_pkt": "2026-12-04 21:59"
 }
