@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-07",
-    "london": "London (7 Dec): Gold ne Asia mein 3,792.72 ka naya high sweep karke 3,724.92 tak gira, ab 3,725-3,755 range mein chop hai. Pehla draw neeche equal-lows pool 3,724.92 ki taraf hai — sweep-reaction ya acceptance confirm hue baghair koi signal nahi. Watcher armed hai; killzone/Silver Bullet mein confirmation aaya to signal wahin issue hoga. Abhi 0/5.",
-    "ny": "NY (7 Dec): ECB speech 18:30 PKT note. Gold ka plan wahi hai — 3,724.92 sweep + displacement up = long (TP1 3,762.80), acceptance neeche + retest rejection = short (TP1 3,711.53), 3,754.72 acceptance = long continuation. NY run 18:15 PKT par fresh re-read karega."
+    "london": "London (7 Dec): Gold ne 13:00 Silver Bullet mein MSS 3,746.54 aur shelf 3,754.72 ke upar displacement acceptance diya, pullback hold confirm hai — Whalix AI ne pending pullback LONG issue kiya hai (entry 3,750.50, TP1 3,779.23). Ab 1/5. Market chase nahi; TP1 entry se pehle print hua to call cancel hogi.",
+    "ny": "NY (7 Dec): ECB speech 18:30 PKT note. Gold long pending hai pullback par; NY run 18:15 PKT par fresh re-read karega — fill, TP1-first ya invalidation jo bhi pehle aaya, score wahin hoga."
   },
   "scoreboard": {
     "losses": 1,
@@ -157,7 +157,25 @@
       "tp2": 3768,
       "valid_until": "2026-12-05T02:00:00+05:00",
       "status_note": "TP1 HIT 21:16 PKT — entry 3,695 filled 20:24 PKT (1m low 3,694.73, 1m close 3,694.86; the watcher's 2-minute spot polling missed the brief dip, candle verification confirms the fill — the same candle-fill rule that scored the 3 Dec 1.8-pt miss as unfilled). TP1 3,737.71 printed 21:16 PKT (15m high 3,739.96). Closed at TP1 per scoring discipline: +2.51R (42.71 pts / 17 pts risk). SL 3,678 and invalidation 3,686.36 were never touched. First win of the live record."
+    },
+    {
+      "direction": "LONG",
+      "entry": 3750.5,
+      "id": "sig-2026-12-07-gold-long-london",
+      "invalidation": "15m body close below 3,746.54 (MSS level) before fill cancels the idea; post-fill SL 3,736 governs. TP1 3,779.23 printing before fill voids the call (Magnet-First). 15m acceptance below 3,724.92 kills the continuation bias.",
+      "invalidation_level": 3746.54,
+      "issued_pkt": "2026-12-07 14:05",
+      "narrative": "Gold ne Asia high 3,792.72 sweep karke 3,724.92 tak gira, phir London lows ne 3,726 zone teen dafa defend kiya aur 13:00 Silver Bullet 15m ne 3,739.30 se 3,759.31 displacement close diya — MSS 3,746.54 aur shelf 3,754.72 dono ke upar acceptance, bearish FVG top 3,762.80 ke upar bhi closes, pullback lows 3,758.38/3,757.32 hold. Draw ab upar flip hai: pehla pool 3,779.23, phir Asia high 3,792.72. Market long highs par chase hai, is liye entry sirf pullback par hai — 15m FVG 3,742.62-3,758.38 ka CE 3,750.50; SL displacement origin ke neeche hai. Price daily premium / bearish OTE mein hai aur neeche 3,724.92 equal-lows pool abhi untapped hai — size chhoti rakho. ECB speech 18:30 PKT par spike fill mumkin hai. Fill na hua to 02:00 PKT par expires.",
+      "pair": "GOLD (XAU/USD)",
+      "rr_tp1": 1.98,
+      "session": "London — Silver Bullet displacement, pending pullback",
+      "sl": 3736,
+      "status": "pending",
+      "strength": 70,
+      "tp1": 3779.23,
+      "tp2": 3792.72,
+      "valid_until": "2026-12-08T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-07 11:45"
+  "updated_pkt": "2026-12-07 14:05"
 }
