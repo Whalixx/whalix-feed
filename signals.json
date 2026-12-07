@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-04",
-    "london": "London (4 Dec): Gold kal ke breakout fail ke baad 3,737.71 se 3,614.59 tak gira, phir 3,614.59-3,645.15 range mein chop raha. Koi A-grade signal nahi bana — 0/5. London ne sell-side liquidity le li hai; NY mein continuation chase nahi, sweep-reaction ka intezaar hai.",
-    "ny": "NY (4 Dec): NFP displacement ke baad pending gold long 3,695 par fill hua (20:24 PKT) aur TP1 3,737.71 21:16 PKT par hit — trade +2.51R par close. Live record ab 1W / 1L, total +1.80R. Price ~3,746 hai, agla draw kal ka high 3,768 hai — chase nahi; 3,768 acceptance ke baad pullback hold hua to fresh long re-read hoga. PM Silver Bullet 23:00-00:00 PKT baqi hai. Aaj 1/5 signals."
+    "date": "2026-12-07",
+    "london": "London (7 Dec): Gold ne Asia mein 3,792.72 ka naya high sweep karke 3,724.92 tak gira, ab 3,725-3,755 range mein chop hai. Pehla draw neeche equal-lows pool 3,724.92 ki taraf hai — sweep-reaction ya acceptance confirm hue baghair koi signal nahi. Watcher armed hai; killzone/Silver Bullet mein confirmation aaya to signal wahin issue hoga. Abhi 0/5.",
+    "ny": "NY (7 Dec): ECB speech 18:30 PKT note. Gold ka plan wahi hai — 3,724.92 sweep + displacement up = long (TP1 3,762.80), acceptance neeche + retest rejection = short (TP1 3,711.53), 3,754.72 acceptance = long continuation. NY run 18:15 PKT par fresh re-read karega."
   },
   "scoreboard": {
     "losses": 1,
@@ -159,5 +159,5 @@
       "status_note": "TP1 HIT 21:16 PKT — entry 3,695 filled 20:24 PKT (1m low 3,694.73, 1m close 3,694.86; the watcher's 2-minute spot polling missed the brief dip, candle verification confirms the fill — the same candle-fill rule that scored the 3 Dec 1.8-pt miss as unfilled). TP1 3,737.71 printed 21:16 PKT (15m high 3,739.96). Closed at TP1 per scoring discipline: +2.51R (42.71 pts / 17 pts risk). SL 3,678 and invalidation 3,686.36 were never touched. First win of the live record."
     }
   ],
-  "updated_pkt": "2026-12-04 21:59"
+  "updated_pkt": "2026-12-07 11:45"
 }
