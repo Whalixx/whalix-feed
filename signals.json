@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-08",
-    "london": "London (8 Dec): Gold ne 3,774.99 equal-highs grab nahi kiya (high sirf 3,770.44); 14:45 par 3,746.92 pool sweep hua lekin bounce fail ho gaya — koi signal nahi bana. Din ka draw abhi baqi hai: neeche 3,724.92 pool untapped hai.",
-    "ny": "NY (8 Dec): Gold 3,747.82 par lows mein hai — pehla draw neeche 3,740.38 phir 3,724.92 equal-lows pool hai. Abhi NO-TRADE: 3,740.38 acceptance par short, pool sweep+displacement par long, ya NY Judas up (3,764.69 sweep) par short arm hoga — watcher levels par nazar rakhe hue hai. Kal FOMC hai (10 Dec 00:00 PKT), har plan aaj 02:00 PKT par expire hoga."
+    "date": "2026-12-09",
+    "london": "London (9 Dec): Gold ne Asia mein 3,724.92/3,721.79 pool sweep karke 3,716.99 se displacement up diya (3,765.30 tak) — ab 3,736 par 1H FVG mein pullback hai. A-grade long do triggers par arm hoga: London sweep of 3,716.99 + displacement up, ya 3,757.95 reclaim + pullback. Confirmation ke baghair koi signal nahi; watcher live hai.",
+    "ny": "NY (9 Dec): FOMC aaj raat 00:00 PKT hai (press conference 00:30) aur BoC 19:45 PKT — har plan 23:30 PKT par expire hoga, FOMC se pehle flat. NY mein gold ka draw acceptance par 3,778/3,792.72 upar ya 3,716.99 pool sweep neeche hai; NY run 18:15 PKT par fresh grade dega."
   },
   "scoreboard": {
     "losses": 2,
@@ -178,5 +178,5 @@
       "status_note": "SL HIT 16:50 PKT — entry 3,750.50 filled 14:48 PKT (1m low 3,749.79, close 3,750.31; the 14:45 15m candle closed 3,747.62, above invalidation 3,746.54, so the pre-fill invalidation never triggered and the position was legitimately active). TP1 3,779.23 never printed after issue (post-issue high 3,766.56). Price bounced only to 3,756.19 (15:15), failed to hold shelf 3,754.72, then rolled over; SL 3,736 was touched 16:50 PKT (1m low 3,735.67; 16:45 15m low 3,732.16). Closed at -1.00R (14.50 pts risk). The London Silver Bullet displacement did not hold — the untapped 3,724.92 equal-lows pool below remained the first draw. Scored honestly as a loss."
     }
   ],
-  "updated_pkt": "2026-12-08 18:15"
+  "updated_pkt": "2026-12-09 11:45"
 }
