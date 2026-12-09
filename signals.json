@@ -14,7 +14,7 @@
   "outlook": {
     "date": "2026-12-09",
     "london": "London (9 Dec): Gold ne Asia pool sweep (3,716.99) ke baad 13:30 displacement se 3,766.65 tak push kiya (Asia high 3,765.30 wick-grab, acceptance nahi), phir pullback ne 3,745.07-3,749.52 FVG do dafa hold kiya — London ka kaam mukammal: draw ab upar hai, entry NY pullback par hai.",
-    "ny": "NY (9 Dec): GOLD LONG 3,750 CANCELLED — TP1 3,766.65 entry se pehle print hua (19:32 PKT), entry kabhi fill nahi hua (post-issue low 3,752.13), Magnet-First se call void; yeh trade nahi tha, scoreboard unchanged. Price 3,766.65 ke upar accept kar raha hai (19:45 close 3,769.92) — agla draw 3,778.00/3,792.72 hai, lekin fresh continuation sirf retest-hold + displacement up par hoga (R:R >= 1:1.5 to first pool), highs par chase nahi. FOMC 00:00 PKT: 23:30 PKT se pehle flat."
+    "ny": "NY (9 Dec): Gold retest 3,766.65 par hold nahi kar saka — 3,778.00 aur PDH 3,792.72 print hokar reject hue (20:00 high 3,792.84), phir chaar 15m closes 3,766.65 ke neeche rahe (21:45 close 3,764.09), displacement up bhi nahi aaya. Is liye koi naya signal nahi — pools entry se pehle taken hain, highs par chase mana hai. Agla faisla: 3,778.00 ke upar 15m acceptance + retest hold par continuation re-grade, ya 3,759.74 ke neeche 15m body close par downside re-grade (short sirf retest + displacement down par). FOMC 00:00 PKT: 23:30 PKT se pehle flat."
   },
   "scoreboard": {
     "losses": 2,
@@ -197,5 +197,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,766.65 printed before entry (19:32 PKT 1m high 3,771.23; 19:30 15m high 3,771.50) while entry 3,750 never filled (post-issue low 3,752.13 at 18:30 PKT) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss. Price later accepted above 3,766.65 (19:45 15m close 3,769.92, spot ~3,769.08 at 20:03 PKT), opening 3,778.00/3,792.72, but no retest-hold + displacement confirmation for a fresh continuation has printed yet — no chase at the highs."
     }
   ],
-  "updated_pkt": "2026-12-09 20:03"
+  "updated_pkt": "2026-12-09 22:00"
 }
