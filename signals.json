@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-09",
-    "london": "London (9 Dec): Gold ne Asia mein 3,724.92/3,721.79 pool sweep karke 3,716.99 se displacement up diya (3,765.30 tak) — ab 3,736 par 1H FVG mein pullback hai. A-grade long do triggers par arm hoga: London sweep of 3,716.99 + displacement up, ya 3,757.95 reclaim + pullback. Confirmation ke baghair koi signal nahi; watcher live hai.",
-    "ny": "NY (9 Dec): FOMC aaj raat 00:00 PKT hai (press conference 00:30) aur BoC 19:45 PKT — har plan 23:30 PKT par expire hoga, FOMC se pehle flat. NY mein gold ka draw acceptance par 3,778/3,792.72 upar ya 3,716.99 pool sweep neeche hai; NY run 18:15 PKT par fresh grade dega."
+    "london": "London (9 Dec): Gold ne Asia pool sweep (3,716.99) ke baad 13:30 displacement se 3,766.65 tak push kiya (Asia high 3,765.30 wick-grab, acceptance nahi), phir pullback ne 3,745.07-3,749.52 FVG do dafa hold kiya — London ka kaam mukammal: draw ab upar hai, entry NY pullback par hai.",
+    "ny": "NY (9 Dec): GOLD LONG pending 3,750 (SL 3,740, TP1 3,766.65, TP2 3,778.00) — FVG hold + displacement up confirm hai; TP1 entry se pehle print hua to call void. FOMC 00:00 PKT aur BoC 19:45 PKT: signal 23:30 PKT par expire, FOMC se pehle flat. BTC/ETH highs par chase hain, koi non-gold signal nahi."
   },
   "scoreboard": {
     "losses": 2,
@@ -176,7 +176,25 @@
       "tp2": 3792.72,
       "valid_until": "2026-12-08T02:00:00+05:00",
       "status_note": "SL HIT 16:50 PKT — entry 3,750.50 filled 14:48 PKT (1m low 3,749.79, close 3,750.31; the 14:45 15m candle closed 3,747.62, above invalidation 3,746.54, so the pre-fill invalidation never triggered and the position was legitimately active). TP1 3,779.23 never printed after issue (post-issue high 3,766.56). Price bounced only to 3,756.19 (15:15), failed to hold shelf 3,754.72, then rolled over; SL 3,736 was touched 16:50 PKT (1m low 3,735.67; 16:45 15m low 3,732.16). Closed at -1.00R (14.50 pts risk). The London Silver Bullet displacement did not hold — the untapped 3,724.92 equal-lows pool below remained the first draw. Scored honestly as a loss."
+    },
+    {
+      "direction": "LONG",
+      "entry": 3750,
+      "id": "sig-2026-12-09-gold-long-ny",
+      "invalidation": "15m body close below 3,745.07 (FVG bottom) before fill cancels the idea; post-fill SL 3,740 governs. TP1 3,766.65 printing before fill voids the call (Magnet-First).",
+      "invalidation_level": 3745.07,
+      "issued_pkt": "2026-12-09 18:20",
+      "narrative": "Gold ne Asia mein 3,724.92/3,721.79 pool sweep karke London mein 3,766.65 tak displacement diya (Asia high 3,765.30 wick-grab), phir pullback ne 13:30 displacement FVG 3,745.07-3,749.52 ko do dafa tap kiya (lows 3,747.47 aur 3,749.08) aur dono dafa displacement up close aaya (17:30 close 3,755.71, 18:00 close 3,759.83) — FVG hold + higher lows, draw ab upar London high 3,766.65 phir 3,778.00 ki taraf hai. Entry sirf NY pullback par hai (3,750, FVG top/origin retest); SL FVG bottom aur tap lows ke neeche hai. Aaj raat FOMC 00:00 PKT hai aur BoC 19:45 PKT — size chhoti rakho, signal 23:30 PKT par expire hoga, FOMC se pehle flat.",
+      "pair": "GOLD (XAU/USD)",
+      "rr_tp1": 1.67,
+      "session": "New York",
+      "sl": 3740,
+      "status": "pending",
+      "strength": 74,
+      "tp1": 3766.65,
+      "tp2": 3778.0,
+      "valid_until": "2026-12-09T23:30:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-09 11:45"
+  "updated_pkt": "2026-12-09 18:20"
 }
