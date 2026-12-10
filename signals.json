@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-10",
-    "london": "London (10 Dec): Gold FOMC spike 3,828.55 reject kar ke 3,753.40 par hai — equal-lows pool 3,747.47 sirf 6 pts neeche hai, pehla draw neeche hai. Short sirf retest (3,759.74-3,766.65) rejection + displacement down par, long sirf 3,733.95 sweep + displacement up par. SNB 13:30 PKT (CHF blocked).",
-    "ny": "NY (10 Dec): US CPI 18:30 PKT red-folder hai — London ke plans 18:00 PKT par expire honge, CPI se pehle flat. NY run CPI ke baad fresh grade dega; gold ka draw CPI reaction + 3,747.47/3,779.57 pools ke faislay par hoga."
+    "london": "London (10 Dec): Gold ne 3,747.47 pool sweep kiya (low 3,735.00) magar 3,733.95 taken nahi hua — price higher lows ke saath grind up kar ke 3,766.91 par hai, equal-highs 3,779.57 sirf ~13 pts upar. Din ka draw dono taraf adhoora raha, London mein zero signals.",
+    "ny": "NY (10 Dec): US CPI 18:30 PKT hai — CPI se pehle koi entry nahi. Gold EQ 3,768 par hai; post-CPI plan: 3,779.57 grab + displacement down = short re-grade, acceptance upar = long pullback, 3,733.95 sweep + displacement up = long re-grade. Watchlist 02:00 PKT tak live hai."
   },
   "scoreboard": {
     "losses": 2,
@@ -197,5 +197,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,766.65 printed before entry (19:32 PKT 1m high 3,771.23; 19:30 15m high 3,771.50) while entry 3,750 never filled (post-issue low 3,752.13 at 18:30 PKT) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss. Price later accepted above 3,766.65 (19:45 15m close 3,769.92, spot ~3,769.08 at 20:03 PKT), opening 3,778.00/3,792.72, but no retest-hold + displacement confirmation for a fresh continuation has printed yet — no chase at the highs."
     }
   ],
-  "updated_pkt": "2026-12-10 11:45"
+  "updated_pkt": "2026-12-10 18:15"
 }
