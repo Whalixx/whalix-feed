@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-10",
-    "london": "London (10 Dec): Gold ne 3,747.47 pool sweep kiya (low 3,735.00) magar 3,733.95 taken nahi hua — price higher lows ke saath grind up kar ke 3,766.91 par hai, equal-highs 3,779.57 sirf ~13 pts upar. Din ka draw dono taraf adhoora raha, London mein zero signals.",
-    "ny": "NY (10 Dec): US CPI 18:30 PKT hai — CPI se pehle koi entry nahi. Gold EQ 3,768 par hai; post-CPI plan: 3,779.57 grab + displacement down = short re-grade, acceptance upar = long pullback, 3,733.95 sweep + displacement up = long re-grade. Watchlist 02:00 PKT tak live hai."
+    "date": "2026-12-11",
+    "london": "London (11 Dec): Gold Dec 10 ki bearish displacement ke baad Asia EQ 3,648 par hai — pehla draw upar Asia high 3,669.48 ka grab hai, wahan rejection + displacement down par short arm hoga. GBP GDP 12:00 PKT hai, GBP pairs blocked hain. Blind entry ka R:R fail hai, is liye London mein abhi zero signals, triggers live hain.",
+    "ny": "NY (11 Dec): Koi red-folder USD event nahi (sirf FOMC speakers). Gold ka HTF draw neeche hai jab tak 3,697.05 reclaim na ho — NY mein short sirf grab-rejection confirmation par, long sirf 3,627.27 sweep + displacement up ya 3,669.48 acceptance par. Watchlist 02:00 PKT tak live hai."
   },
   "scoreboard": {
     "losses": 2,
@@ -197,5 +197,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,766.65 printed before entry (19:32 PKT 1m high 3,771.23; 19:30 15m high 3,771.50) while entry 3,750 never filled (post-issue low 3,752.13 at 18:30 PKT) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss. Price later accepted above 3,766.65 (19:45 15m close 3,769.92, spot ~3,769.08 at 20:03 PKT), opening 3,778.00/3,792.72, but no retest-hold + displacement confirmation for a fresh continuation has printed yet — no chase at the highs."
     }
   ],
-  "updated_pkt": "2026-12-10 18:15"
+  "updated_pkt": "2026-12-11 11:45"
 }
