@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-11",
-    "london": "London (11 Dec): Gold Dec 10 ki bearish displacement ke baad Asia EQ 3,648 par hai — pehla draw upar Asia high 3,669.48 ka grab hai, wahan rejection + displacement down par short arm hoga. GBP GDP 12:00 PKT hai, GBP pairs blocked hain. Blind entry ka R:R fail hai, is liye London mein abhi zero signals, triggers live hain.",
-    "ny": "NY (11 Dec): Koi red-folder USD event nahi (sirf FOMC speakers). Gold ka HTF draw neeche hai jab tak 3,697.05 reclaim na ho — NY mein short sirf grab-rejection confirmation par, long sirf 3,627.27 sweep + displacement up ya 3,669.48 acceptance par. Watchlist 02:00 PKT tak live hai."
+    "london": "London (11 Dec): Gold ne Asia high 3,669.48 grab karke acceptance di (12:45 close 3,680.41, retest 3,680.77 hold) aur 3,716.89 tak gaya — 3,688.98 aur 3,697.05 dono draws liye gaye, short idea khatam. Blind short na lena squeeze guard ki jeet thi. London mein zero signals, day total 0/5.",
+    "ny": "NY (11 Dec): Koi red-folder USD event nahi, sirf Fed speakers (19:00/19:40/00:00 PKT). Gold 3,699.70 premium mein hai, 18:00 sweep-bounce ne MSS 3,707.10 confirm nahi kiya — long sirf 3,716.89 acceptance + pullback ya 3,680.77 Judas sweep + displacement up par, short sirf grab + displacement down par. Watchlist 02:00 PKT tak live hai."
   },
   "scoreboard": {
     "losses": 2,
@@ -197,5 +197,5 @@
       "status_note": "Cancelled by Whalix AI — TP1 3,766.65 printed before entry (19:32 PKT 1m high 3,771.23; 19:30 15m high 3,771.50) while entry 3,750 never filled (post-issue low 3,752.13 at 18:30 PKT) — thesis void per Magnet-First Rule. Never filled — not a trade, not a loss. Price later accepted above 3,766.65 (19:45 15m close 3,769.92, spot ~3,769.08 at 20:03 PKT), opening 3,778.00/3,792.72, but no retest-hold + displacement confirmation for a fresh continuation has printed yet — no chase at the highs."
     }
   ],
-  "updated_pkt": "2026-12-11 11:45"
+  "updated_pkt": "2026-12-11 18:15"
 }
