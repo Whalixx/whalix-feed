@@ -208,12 +208,13 @@
       "rr_tp1": 2.84,
       "session": "New York — pending pullback",
       "sl": 3702,
-      "status": "pending",
+      "status": "active",
+      "status_note": "ACTIVE 18:30 PKT — entry 3,690 filled on the CAD CPI spike (18:30 1m H3,690.28 C3,690.08; spot 3,689.70 at 18:31 PKT verification). SL 3,702 governs post-fill, TP1 3,655.89, TP2 3,646.70. Expires 02:00 PKT 15 Dec.",
       "strength": 70,
       "tp1": 3655.89,
       "tp2": 3646.7,
       "valid_until": "2026-12-15T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-14 18:17"
+  "updated_pkt": "2026-12-14 18:31"
 }
