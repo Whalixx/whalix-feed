@@ -14,7 +14,7 @@
   "outlook": {
     "date": "2026-12-14",
     "london": "London (14 Dec, late run 18:05 PKT): Gold Asia high 3,725.76 se London displacement mein 3,655.89 tak gira, phir bounce 3,698.06 par reject ho raha hai — price din ke EQ 3,690.83 ke qareeb mid-range hai, dono taraf MSS confirmation absent hai. London mein zero signals, day total 0/5.",
-    "ny": "NY (14 Dec): USD/GBP red-folder nahi, sirf CAD CPI 18:30 PKT (USD/CAD blocked). Gold short sirf 3,698.06 grab-rejection + 15m displacement down 3,677.45 ke neeche par, long sirf 3,655.89/3,646.70 sweep + displacement up par. Watchlist 02:00 PKT tak live hai."
+    "ny": "NY (14 Dec): Gold bounce 3,698.06 reject, 18:00 15m displacement down 3,677.17 — SHORT pending pullback 3,690, SL 3,702, TP1 3,655.89, TP2 3,646.70 (strength 70, 02:00 PKT tak). CAD CPI 18:30 PKT, USD red-folder nahi. 15m acceptance 3,698.06 ke upar short kill kar degi."
   },
   "scoreboard": {
     "losses": 2,
@@ -215,5 +215,5 @@
       "valid_until": "2026-12-15T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-14 18:15"
+  "updated_pkt": "2026-12-14 18:17"
 }
