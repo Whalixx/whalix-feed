@@ -19,10 +19,10 @@
   "scoreboard": {
     "losses": 2,
     "note": "Record started 2026-11-18. Every call is written before the move and scored in public — wins and losses both.",
-    "total_closed": 3,
-    "total_r": 0.8,
-    "win_pct": 33.3,
-    "wins": 1
+    "total_closed": 4,
+    "total_r": 3.64,
+    "win_pct": 50.0,
+    "wins": 2
   },
   "signals": [
     {
@@ -208,13 +208,13 @@
       "rr_tp1": 2.84,
       "session": "New York — pending pullback",
       "sl": 3702,
-      "status": "active",
-      "status_note": "ACTIVE 18:30 PKT — entry 3,690 filled on the CAD CPI spike (18:30 1m H3,690.28 C3,690.08; spot 3,689.70 at 18:31 PKT verification). SL 3,702 governs post-fill, TP1 3,655.89, TP2 3,646.70. Expires 02:00 PKT 15 Dec.",
+      "status": "tp1",
+      "status_note": "TP1 HIT 20:09 PKT — entry 3,690 filled 18:30 PKT on the CAD CPI spike; TP1 3,655.89 printed 20:09 PKT (1m low 3,653.09; 20:00 15m L3,653.09 C3,659.41) and price stayed below it — not a wick. Watcher wake came late at 21:55 PKT (spot 3,647.39); candle verification confirms the earlier print. Closed at TP1 per scoring discipline: +2.84R (34.11 pts / 12 pts risk). TP2 3,646.70 also printed later (21:36 PKT, 1m low 3,645.00) but scoring stays at TP1. SL 3,702 was never touched (post-fill high 3,691.80 at 18:37 PKT).",
       "strength": 70,
       "tp1": 3655.89,
       "tp2": 3646.7,
       "valid_until": "2026-12-15T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-14 18:31"
+  "updated_pkt": "2026-12-14 21:56"
 }
