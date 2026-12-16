@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-15",
-    "london": "London (15 Dec): Gold Asia high 3,691.11 kai dafa sweep hua (high 3,694.83) magar acceptance nahi aayi, phir higher lows se dobara highs par — na short displacement-down (3,673.62 ke neeche) aaya, na long acceptance (3,698.06 ke upar). GBP unemployment 4.7% print hua. London mein zero signals, day total 0/5.",
-    "ny": "NY (15 Dec): USD PPI 18:30 PKT red-folder — spike chase nahi. Gold ~3,693.65 premium mein 3,695/3,698.06 supply par hai: SHORT sirf sweep + displacement-down 3,673.62 ke neeche + pullback retest par, LONG sirf 3,698.06 acceptance + retest hold par arm hoga (Silver Bullet 20:00-21:00 / 23:00-00:00 PKT)."
+    "date": "2026-12-16",
+    "london": "London (16 Dec): Gold ~3,665 — raat ki 3,698 acceptance fail (high 3,711.11), Asia equal highs 3,687.99 reject, pehla draw neeche Asia low 3,656.66 ki taraf hai. Short lows par chase, long bina sweep+displacement ke fade — London mein zero signals. GBP CPI 12:00 PKT red-folder. Triggers watchlist par live hain (Silver Bullet 13:00-14:00 PKT).",
+    "ny": "NY (16 Dec): USD Retail Sales 18:30 PKT red-folder — spike chase nahi. Gold LONG sirf 3,656.66/3,646.70 sweep + displacement-up 3,676.72 ke upar + pullback par, SHORT sirf 3,687.99 sweep + displacement-down 3,663.81 ke neeche + retest par, ya 3,698.06 acceptance+retest hold par long arm hoga (Silver Bullet 20:00-21:00 / 23:00-00:00 PKT)."
   },
   "scoreboard": {
     "losses": 2,
@@ -216,5 +216,5 @@
       "valid_until": "2026-12-15T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-15 18:15"
+  "updated_pkt": "2026-12-16 11:45"
 }
