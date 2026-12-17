@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-16",
-    "london": "London (16 Dec): Gold ne Asia low 3,656.66 acceptance ke saath tora, 3,646.70/3,635.46 pools print hue (low 3,634.71), bounce sirf ~3,646 tak — pehla draw neeche complete, London mein zero signals.",
-    "ny": "NY (16 Dec): USD Retail Sales 18:30 PKT red-folder — spike chase nahi. Gold ~3,641 discount extreme par hai: LONG sirf 3,627.27 sweep + displacement-up 3,646.70 ke upar + pullback par, SHORT sirf 3,656.66 pullback rejection + displacement-down 3,646.70 ke neeche + retest par (Silver Bullet 20:00-21:00 / 23:00-00:00 PKT)."
+    "date": "2026-12-17",
+    "london": "London (17 Dec): Gold kal 3,600 sweep ke baad bounce karke ~3,665 par Asia high 3,670.52 ke neeche hai — pehla draw upar 3,676.72/3,687.99 equal highs sweep ki taraf hai. Short sirf sweep + displacement-down 3,656.66/3,663.81 ke neeche + retest par; long sirf Asia low 3,639.88 sweep + displacement-up par. London open par zero signals.",
+    "ny": "NY (17 Dec): BoE 17:00 aur ECB 18:15 PKT red-folder — spike chase nahi. Gold triggers wohi hain: 3,687.99 sweep rejection par short (TP1 3,646.70), 3,639.88 sweep + displacement-up par long (TP1 3,670.52), Silver Bullet 20:00-21:00 / 23:00-00:00 PKT confirmation ke saath."
   },
   "scoreboard": {
     "losses": 2,
@@ -216,5 +216,5 @@
       "valid_until": "2026-12-15T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-16 18:15"
+  "updated_pkt": "2026-12-17 11:45"
 }
