@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-18",
-    "london": "London (18 Dec): Gold ne 3,687.99 pool sweep (3,701.87) ke baad Asia high 3,696.37 reject kiya, displacement-down confirm — short sirf 3,678 pullback (FVG) par pending hai, TP1 3,647.30. Lows chase nahi.",
-    "ny": "NY (18 Dec): US UoM sentiment 20:00 PKT (medium), koi red-folder USD nahi. Gold short pending 02:00 PKT tak valid; TP1 pehle print hua to call void. 3,696.37 ke upar acceptance = bearish bias dead. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
+    "london": "London (18 Dec): Gold ne 3,647.30/3,639.88 pools sweep karke 3,622.69 low banaya — London short ka TP1 entry se pehle print hua, call void/cancel (na win na loss). Bounce 3,639.19 par ruka, displacement-up nahi aaya.",
+    "ny": "NY (18 Dec): Gold short sirf 3,647 pullback (FVG top/breakdown origin) par pending hai, TP1 3,622.69, valid 02:00 PKT; TP1 pehle print hua to call void. 3,656.59 ke upar 15m close = idea dead. UoM sentiment 20:00 PKT (medium), koi red-folder USD nahi. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
   },
   "scoreboard": {
     "losses": 2,
@@ -233,7 +233,25 @@
       "tp1": 3647.3,
       "tp2": 3639.88,
       "valid_until": "2026-12-19T02:00:00+05:00"
+    },
+    {
+      "direction": "SHORT",
+      "entry": 3647,
+      "id": "sig-2026-12-18-gold-short-ny",
+      "invalidation": "15m body close above 3,656.59 (London breakdown origin high) before fill cancels the idea; post-fill SL 3,659 governs. TP1 3,622.69 printing before fill voids the call (Magnet-First).",
+      "invalidation_level": 3656.59,
+      "issued_pkt": "2026-12-18 18:15",
+      "narrative": "London ne gold ka draw complete kiya: 3,647.30/3,639.88 pools sweep hoke price 3,622.69 tak gaya, phir bounce 3,639.19 par ruk kar 3,627-3,639 consolidation bana raha hai — koi displacement-up ya acceptance nahi. Daily bearish staircase qaim hai; pehla draw neeche aaj ke low 3,622.69 phir 3,600.00 pool ki taraf hai. Lows chase nahi: entry sirf NY Judas/pullback par hai, bearish FVG top (3,645) ke upar breakdown origin zone mein 3,647; SL origin high 3,656.59 ke upar hai. London draw ho chuka hai is liye reversal risk hai — size chhoti rakho. US Current Account 18:30 (low) aur UoM sentiment 20:00 PKT (medium) par spike fill mumkin hai; koi red-folder USD nahi. Fill na hua to 02:00 PKT par expires.",
+      "pair": "GOLD (XAU/USD)",
+      "rr_tp1": 2.03,
+      "session": "New York — pending pullback",
+      "sl": 3659,
+      "status": "pending",
+      "strength": 67,
+      "tp1": 3622.69,
+      "tp2": 3600.0,
+      "valid_until": "2026-12-19T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-18 15:16"
+  "updated_pkt": "2026-12-18 18:15"
 }
