@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-21",
-    "london": "London (21 Dec): Gold Asia mein 3,666.70 sweep-reject ke baad 3,621.95 tak gira, bounce 3,647.11 par ruka — short sirf 3,643 pullback (bearish FVG) par pending hai, TP1 3,621.95. TP1 pehle print hua to call void.",
-    "ny": "NY (21 Dec): Koi red-folder USD/GBP nahi aaj; kal CB Confidence 20:00 PKT (medium), Wed PCE/GDP high. Gold short 02:00 PKT tak valid; 3,647.11 ke upar 15m close = idea dead. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
+    "london": "London (21 Dec): Gold Asia mein 3,666.70 sweep-reject ke baad 3,614.00 equal lows tak gira; London short 3,643 kabhi fill nahi hua, TP1 pehle print hone par cancelled — koi trade nahi.",
+    "ny": "NY (21 Dec): Koi red-folder USD nahi; Chicago Fed 18:30 PKT (medium), kal CB Confidence, Wed PCE/GDP high. Gold short sirf 3,628 pullback (shelf) par pending hai, TP1 3,614.00; 3,630.32 ke upar 15m close = idea dead. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
   },
   "scoreboard": {
     "losses": 2,
@@ -271,7 +271,25 @@
       "tp1": 3621.95,
       "tp2": 3611.43,
       "valid_until": "2026-12-22T02:00:00+05:00"
+    },
+    {
+      "direction": "SHORT",
+      "entry": 3628,
+      "id": "sig-2026-12-21-gold-short-ny",
+      "invalidation": "15m body close above 3,630.32 (shelf high) kills the idea; post-fill SL 3,632.50 governs. TP1 3,614.00 printing before fill voids the call (Magnet-First).",
+      "invalidation_level": 3630.32,
+      "issued_pkt": "2026-12-21 18:15",
+      "narrative": "London ne gold ka draw complete kiya: Asia sweep-reject 3,666.70 ke baad price 3,614.00 equal lows tak gaya, aur har bounce lower high par ruka (3,647.11, 3,633.88, 3,630.32, 3,629.19, 3,626.11). Daily bearish staircase qaim hai; pehla draw neeche equal lows 3,614.00 phir 3,600.00 pool ki taraf hai. Lows chase nahi: entry sirf NY Judas/pullback par hai, 3,626-3,629 supply shelf ke andar 3,628; SL shelf high ke upar hai. London draw ho chuka hai aur price discount mein hai — reversal risk hai, size chhoti rakho. Aaj raat koi red-folder USD nahi; Christmas week thin liquidity hai. Fill na hua to 02:00 PKT par expires.",
+      "pair": "GOLD (XAU/USD)",
+      "rr_tp1": 3.11,
+      "session": "New York — pending pullback",
+      "sl": 3632.5,
+      "status": "pending",
+      "strength": 67,
+      "tp1": 3614.0,
+      "tp2": 3600.0,
+      "valid_until": "2026-12-22T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-21 18:03"
+  "updated_pkt": "2026-12-21 18:15"
 }
