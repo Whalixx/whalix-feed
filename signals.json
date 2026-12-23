@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-23",
-    "london": "London (23 Dec): Gold ~3,576 mid-range hai, pehla draw neeche 3,567.05/3,555.16 hai jo spot ke sar par hai — pullback-short ka TP1 entry se pehle print hoga is liye koi signal nahi; 3,567 ke neeche acceptance ya 3,555 sweep-reject + 3,582.44 ke upar displacement watch hai.",
-    "ny": "NY (23 Dec): Core PCE + Final GDP red-folder 18:30 PKT — us window mein koi naya signal nahi. Gold ka pehla draw neeche 3,555.16 hai; short sirf acceptance + shelf retest reject par, long sirf sweep-reject + displacement-up confirmation par. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
+    "london": "London (23 Dec): Gold ne 3,597.14 equal-highs do dafa reject kiya (Asia + 14:00 PKT), phir lower highs ke saath ~3,581 par aa gaya — pehla draw neeche 3,567.05/3,555.16 hai, koi signal nahi diya gaya.",
+    "ny": "NY (23 Dec): Core PCE + Final GDP red-folder 18:30 PKT — news window mein koi signal nahi. Gold ~3,581, pehla draw neeche 3,567.05 phir 3,555.16; short sirf post-news acceptance + shelf retest reject par, long sirf 3,555 sweep-reject + displacement-up par. Silver Bullet 20:00-21:00 / 23:00-00:00 PKT."
   },
   "scoreboard": {
     "losses": 2,
@@ -292,5 +292,5 @@
       "valid_until": "2026-12-22T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-23 11:45"
+  "updated_pkt": "2026-12-23 18:15"
 }
