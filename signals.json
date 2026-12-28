@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-28",
-    "london": "London (28 Dec): Gold reopen ke baad neeche draw par hai (Asia low 3,567, pool 3,553) — short sirf 3,596-3,608 retest zone par rejection + displacement confirmation se bane ga, abhi koi signal nahi. Post-Christmas thin liquidity, size chhoti rakho.",
-    "ny": "NY (28 Dec): Agar London mein gold 3,567/3,553 pool sweep karke reject kare to NY mein long re-grade mumkin hai; 3,620 ke upar acceptance aayi to draw upar 3,639.88 flip ho jayega. Aaj koi red-folder USD event nahi; FOMC minutes 30 Dec ko hain."
+    "london": "London (28 Dec): Gold ne Asia low 3,567 hold kiya aur 3,570-3,586 range mein raha — 3,596-3,608 retest zone tak gaya hi nahi, koi signal nahi bana. GBP bank holiday, post-Christmas thin liquidity.",
+    "ny": "NY (28 Dec): Gold ~3,575 discount mein hai, pehla draw neeche 3,567 phir 3,553 pool hai — short sirf NY Judas pullback 3,596-3,608 par reject + displacement-down se, long sirf 3,567/3,553 sweep-reject + displacement-up se. Abhi koi signal nahi; koi red-folder USD nahi, FOMC minutes 30 Dec ko hain."
   },
   "scoreboard": {
     "losses": 2,
@@ -292,5 +292,5 @@
       "valid_until": "2026-12-22T02:00:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-28 11:45"
+  "updated_pkt": "2026-12-28 18:15"
 }
