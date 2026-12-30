@@ -17,11 +17,11 @@
     "ny": "NY (30 Dec): Gold ka pehla draw upar 3,565 shelf, phir 3,577.25 hai; 3,531.31 ke neeche 15m close idea khatam kar dega. FOMC minutes raat 00:00 PKT (31 Dec) hain — signal 23:30 PKT par expire hoga, minutes se pehle flat."
   },
   "scoreboard": {
-    "losses": 2,
+    "losses": 3,
     "note": "Record started 2026-11-18. Every call is written before the move and scored in public — wins and losses both.",
-    "total_closed": 4,
-    "total_r": 3.64,
-    "win_pct": 50.0,
+    "total_closed": 5,
+    "total_r": 2.64,
+    "win_pct": 40.0,
     "wins": 2
   },
   "signals": [
@@ -303,12 +303,13 @@
       "rr_tp1": 2.0,
       "session": "London — pending pullback",
       "sl": 3530.5,
-      "status": "pending",
+      "status": "sl",
       "strength": 70,
       "tp1": 3565.0,
       "tp2": 3577.25,
-      "valid_until": "2026-12-30T23:30:00+05:00"
+      "valid_until": "2026-12-30T23:30:00+05:00",
+      "status_note": "SL HIT 15:56 PKT — entry 3,542 filled ~13:30 PKT (13:30 15m low exactly 3,542.00, close 3,542.00; 13:45 15m closed 3,538.28, so the FVG retest did not hold). TP1 3,565 never printed after issue (post-issue high 3,553.35). Price ground down through the HL zone: 15:45 15m closed 3,529.99, below invalidation 3,531.31, and SL 3,530.50 was touched 15:56 PKT (1m low 3,529.41). Closed at -1.00R (11.50 pts risk). The Asia sweep-reject displacement did not hold — counter-trend long against the daily bearish staircase failed and price continued to ~3,511 by 18:05 PKT. Watcher wake came late at 18:12 PKT (spot 3,512.91); candle verification confirms the earlier fill and SL. Scored honestly as a loss. No chase short into the lows; flat before FOMC minutes 00:00 PKT."
     }
   ],
-  "updated_pkt": "2026-12-30 11:45"
+  "updated_pkt": "2026-12-30 18:13"
 }
