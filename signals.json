@@ -13,8 +13,8 @@
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
     "date": "2026-12-30",
-    "london": "London (30 Dec): Gold Asia sweep 3,515.63 ke baad displacement-up se 3,555.80 tak gaya — pullback long 3,542 pending hai (SL 3,530.50, TP1 3,565 shelf, TP2 3,577.25). Counter-trend scalp, size chhoti; koi red-folder event nahi.",
-    "ny": "NY (30 Dec): Gold ka pehla draw upar 3,565 shelf, phir 3,577.25 hai; 3,531.31 ke neeche 15m close idea khatam kar dega. FOMC minutes raat 00:00 PKT (31 Dec) hain — signal 23:30 PKT par expire hoga, minutes se pehle flat."
+    "london": "London (30 Dec): Gold Asia sweep-reject long 3,542 fill hua magar displacement-down ne HL 3,531.31 tora aur SL 3,530.50 hit hua (15:56 PKT) — -1.00R. Price 3,511 tak gaya, daily bearish staircase dobara control mein hai.",
+    "ny": "NY (30 Dec): Gold ~3,511 par day low par hai — lows chase nahi. Short sirf 3,524.76/3,531 shelf sweep-reject + displacement-down confirmation par arm hoga; 3,501 pool sweep + displacement-up aaye to scalp long ka fresh read hoga. FOMC minutes raat 00:00 PKT hain — 23:30 PKT ke baad flat, year-end thin liquidity."
   },
   "scoreboard": {
     "losses": 3,
@@ -311,5 +311,5 @@
       "status_note": "SL HIT 15:56 PKT — entry 3,542 filled ~13:30 PKT (13:30 15m low exactly 3,542.00, close 3,542.00; 13:45 15m closed 3,538.28, so the FVG retest did not hold). TP1 3,565 never printed after issue (post-issue high 3,553.35). Price ground down through the HL zone: 15:45 15m closed 3,529.99, below invalidation 3,531.31, and SL 3,530.50 was touched 15:56 PKT (1m low 3,529.41). Closed at -1.00R (11.50 pts risk). The Asia sweep-reject displacement did not hold — counter-trend long against the daily bearish staircase failed and price continued to ~3,511 by 18:05 PKT. Watcher wake came late at 18:12 PKT (spot 3,512.91); candle verification confirms the earlier fill and SL. Scored honestly as a loss. No chase short into the lows; flat before FOMC minutes 00:00 PKT."
     }
   ],
-  "updated_pkt": "2026-12-30 18:13"
+  "updated_pkt": "2026-12-30 18:15"
 }
