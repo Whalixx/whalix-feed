@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-29",
-    "london": "London (29 Dec): Gold 3,604.34 tak Judas test reject hua (3,608.36 shelf sweep nahi hua), phir displacement-down se Asia low toota aur price 3,565 equal-lows pool par aa gaya. Koi signal issue nahi hua; year-end thin liquidity.",
-    "ny": "NY (29 Dec): Gold ka pehla draw neeche 3,565 equal-lows pool, phir 3,555.16/3,553.12 hai — long sirf pool sweep-reject + displacement-up par, short sirf 3,581-3,588 pullback reject par. Koi red-folder USD nahi; FOMC minutes 31 Dec 00:00 PKT ko hain."
+    "date": "2026-12-30",
+    "london": "London (30 Dec): Gold Asia sweep 3,515.63 ke baad displacement-up se 3,555.80 tak gaya — pullback long 3,542 pending hai (SL 3,530.50, TP1 3,565 shelf, TP2 3,577.25). Counter-trend scalp, size chhoti; koi red-folder event nahi.",
+    "ny": "NY (30 Dec): Gold ka pehla draw upar 3,565 shelf, phir 3,577.25 hai; 3,531.31 ke neeche 15m close idea khatam kar dega. FOMC minutes raat 00:00 PKT (31 Dec) hain — signal 23:30 PKT par expire hoga, minutes se pehle flat."
   },
   "scoreboard": {
     "losses": 2,
@@ -152,11 +152,11 @@
       "session": "New York — Silver Bullet, pending pullback",
       "sl": 3678,
       "status": "tp1",
+      "status_note": "TP1 HIT 21:16 PKT — entry 3,695 filled 20:24 PKT (1m low 3,694.73, 1m close 3,694.86; the watcher's 2-minute spot polling missed the brief dip, candle verification confirms the fill — the same candle-fill rule that scored the 3 Dec 1.8-pt miss as unfilled). TP1 3,737.71 printed 21:16 PKT (15m high 3,739.96). Closed at TP1 per scoring discipline: +2.51R (42.71 pts / 17 pts risk). SL 3,678 and invalidation 3,686.36 were never touched. First win of the live record.",
       "strength": 70,
       "tp1": 3737.71,
       "tp2": 3768,
-      "valid_until": "2026-12-05T02:00:00+05:00",
-      "status_note": "TP1 HIT 21:16 PKT — entry 3,695 filled 20:24 PKT (1m low 3,694.73, 1m close 3,694.86; the watcher's 2-minute spot polling missed the brief dip, candle verification confirms the fill — the same candle-fill rule that scored the 3 Dec 1.8-pt miss as unfilled). TP1 3,737.71 printed 21:16 PKT (15m high 3,739.96). Closed at TP1 per scoring discipline: +2.51R (42.71 pts / 17 pts risk). SL 3,678 and invalidation 3,686.36 were never touched. First win of the live record."
+      "valid_until": "2026-12-05T02:00:00+05:00"
     },
     {
       "direction": "LONG",
@@ -290,7 +290,25 @@
       "tp1": 3614.0,
       "tp2": 3600.0,
       "valid_until": "2026-12-22T02:00:00+05:00"
+    },
+    {
+      "direction": "LONG",
+      "entry": 3542,
+      "id": "sig-2026-12-30-gold-long-london",
+      "invalidation": "15m body close below 3,531.31 (HL) kills the idea; post-fill SL 3,530.50 governs. TP1 3,565.00 printing before fill voids the call (Magnet-First).",
+      "invalidation_level": 3531.31,
+      "issued_pkt": "2026-12-30 11:45",
+      "narrative": "Gold ne kal 3,565 aur 3,553 pools sweep karke 3,523.14 tak gira, aaj Asia mein 3,515.63 sweep low ke baad higher lows aur 09:45-11:15 displacement-up se price 3,555.80 tak gaya — neeche ka draw complete hai, pehla draw ab upar 3,565 broken equal-lows shelf ki taraf hai. Highs chase nahi: entry sirf pullback par hai, 15m bullish FVG 3,539.53-3,542.54 ke top 3,542 par; SL HL 3,531.31 ke neeche hai. Counter-trend scalp hai (daily bearish staircase qaim), year-end thin liquidity hai aur raat FOMC minutes 00:00 PKT hain — size chhoti rakho, signal 23:30 PKT par expire hoga.",
+      "pair": "GOLD (XAU/USD)",
+      "rr_tp1": 2.0,
+      "session": "London — pending pullback",
+      "sl": 3530.5,
+      "status": "pending",
+      "strength": 70,
+      "tp1": 3565.0,
+      "tp2": 3577.25,
+      "valid_until": "2026-12-30T23:30:00+05:00"
     }
   ],
-  "updated_pkt": "2026-12-29 18:15"
+  "updated_pkt": "2026-12-30 11:45"
 }
