@@ -17,11 +17,11 @@
     "ny": "NY (31 Dec): Gold ka pehla draw upar 3,565 shelf, phir 3,577.25 hai; 3,540.93 ke neeche 15m close idea khatam kar dega. Gold raat 03:00 PKT band hoga aur 1 Jan closed hai — signal 02:00 PKT expire hoga, bandish se pehle flat."
   },
   "scoreboard": {
-    "losses": 3,
+    "losses": 4,
     "note": "Record started 2026-11-18. Every call is written before the move and scored in public — wins and losses both.",
-    "total_closed": 5,
-    "total_r": 2.64,
-    "win_pct": 40.0,
+    "total_closed": 6,
+    "total_r": 1.64,
+    "win_pct": 33.3,
     "wins": 2
   },
   "signals": [
@@ -322,13 +322,13 @@
       "rr_tp1": 2.22,
       "session": "London — pending pullback",
       "sl": 3536,
-      "status": "active",
+      "status": "sl",
       "strength": 70,
       "tp1": 3565.0,
       "tp2": 3577.25,
       "valid_until": "2027-01-01T02:00:00+05:00",
-      "status_note": "Entry filled 12:39 PKT — price reached 3,545 (1m low 3,544.57; spot 3,545.30 at 12:40 PKT on Binance PAXG). Invalidation 3,540.93 not touched and TP1 3,565 did not print before fill (post-issue high 3,557.86). Position active: SL 3,536, TP1 3,565, TP2 3,577.25; flat before 02:00 PKT expiry / 03:00 PKT gold close."
+      "status_note": "SL HIT 15:28 PKT — entry 3,545 filled 12:39 PKT; post-fill high was 3,557.50 (14:30 PKT), TP1 3,565 never printed. Price rolled over from the 3,557 zone, broke HL 3,540.93 and SL 3,536 was touched 15:28 PKT (1m low 3,535.99; 15:15 15m candle closed 3,536.55, below invalidation — not a wick; price later fell to 3,532.82). Watcher wake came late at 18:13 PKT (spot 3,535.90); candle verification confirms the earlier SL print. Closed at -1.00R (9.00 pts risk). The Asia sweep-reject / FVG-hold counter-trend long did not hold — daily bearish staircase reasserted. Scored honestly as a loss."
     }
   ],
-  "updated_pkt": "2026-12-31 12:40"
+  "updated_pkt": "2026-12-31 18:14"
 }
