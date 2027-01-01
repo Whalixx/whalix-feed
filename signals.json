@@ -12,9 +12,9 @@
   },
   "feed": "Whalix AI — Signals by Whalix AI (discretionary ICT + Fractal analysis)",
   "outlook": {
-    "date": "2026-12-31",
-    "london": "London (31 Dec): Gold 3,501 sweep-reject long 3,545 fill hua magar 3,565 shelf na milne par roll over — SL 3,536 hit 15:28 PKT, -1R. Draw ab neeche equal lows 3,535 / 3,532.82 ki taraf hai.",
-    "ny": "NY (31 Dec): Gold ~3,538, pehla draw neeche 3,535 equal lows phir 3,532.82 — lows chase nahi, aur aaj gold SL ke baad revenge flip nahi. Short sirf 3,546.42 reclaim-reject + displacement-down par, long sirf sweep + displacement-up par. Claims 18:30 PKT, thin New Year's Eve liquidity; gold 03:00 PKT band, 1 Jan closed — 02:00 PKT se pehle flat."
+    "date": "2027-01-01",
+    "london": "London (1 Jan): New Year's Day — gold/forex market BAND hai (bank holiday), koi gold signal nahi. PAXG print 3,556.87 stale hai. Crypto chop mein hai, exceptional setup nahi — aaj no-trade.",
+    "ny": "NY (1 Jan): Gold/forex poora din band rahenge, reopen Mon 4 Jan ~04:00 PKT. Reopen par pehla sawaal 3,565/3,575.89 acceptance ya rejection hoga. Crypto sirf exceptional (>=80) setup par — BTC 49,728.99 / 48,874.01 watch par hain."
   },
   "scoreboard": {
     "losses": 4,
@@ -330,5 +330,5 @@
       "status_note": "SL HIT 15:28 PKT — entry 3,545 filled 12:39 PKT; post-fill high was 3,557.50 (14:30 PKT), TP1 3,565 never printed. Price rolled over from the 3,557 zone, broke HL 3,540.93 and SL 3,536 was touched 15:28 PKT (1m low 3,535.99; 15:15 15m candle closed 3,536.55, below invalidation — not a wick; price later fell to 3,532.82). Watcher wake came late at 18:13 PKT (spot 3,535.90); candle verification confirms the earlier SL print. Closed at -1.00R (9.00 pts risk). The Asia sweep-reject / FVG-hold counter-trend long did not hold — daily bearish staircase reasserted. Scored honestly as a loss."
     }
   ],
-  "updated_pkt": "2026-12-31 18:15"
+  "updated_pkt": "2027-01-01 11:45"
 }
